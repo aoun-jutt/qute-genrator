@@ -1,0 +1,95 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&display=swap');
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Playfair", serif;
+    font-optical-sizing: auto;
+   
+}
+
+
+body{
+    height: 100vh;
+    background: linear-gradient(40deg , rgb(61, 184, 61) ,rgb(196, 77, 196) ,rgb(73, 73, 187));
+}
+.qoute-box{
+    background: #fff;
+    width: 700px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50% , -50%);
+    padding: 40px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 10px 20px 0 rgba(0, 0, 0, 1);
+}
+.qoute-box h2{
+    font-size: 42px;
+    margin-bottom: 40px;
+    position: relative;
+}
+.qoute-box h2::after{
+    content: '';
+    width: 200px;
+    height: 3px;
+    border-radius: 3px;
+    background: rgb(23, 124, 229);
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+
+}
+.qoute-box blockquote{
+    font-size: 26px;
+    min-height: 116px;
+
+}
+.qoute-box blockquote::before , .qoute-box blockquote::after{
+    content: '"';
+}
+.qoute-box span{
+    display: block;
+    margin-top: 10px;
+    float: right;
+    position: relative;
+}
+.qoute-box span::before{
+    content: '';
+    width: 20px;
+    height: 2px;
+    background: rgb(23, 124, 229);
+    position: absolute;
+    top: 50%;
+    left: -30px;
+}
+.qoute-box div{
+    width: 100%;
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+}
+.qoute-box button{
+    background: rgb(23, 124, 229);
+    color: #fff;
+    border-radius: 25px;
+    border: 1px solid rgb(23, 124, 229);
+    width: 150px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 5px;
+    cursor: pointer;
+
+}
+.qoute-box button img{
+    width: 40px;
+    mix-blend-mode: multiply;
+    margin-right: 10px;
+}
